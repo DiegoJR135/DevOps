@@ -1,0 +1,4 @@
+Sistema de Login
+
+Funcionalidades: - Cadastro de usuário - Login com usuário e senha -
+Validação de credenciais - Mensagens de erro para login inválido
